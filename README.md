@@ -1,24 +1,24 @@
-# Staff12 v0.0.1
+# Infinite Yield
 
-Admin panel for your own Roblox Studio experience. Independent implementation; not an Infinite Yield fork or executor script.
+The best command line script for roblox.
 
-## Installation
-1. Open `source`. Copy only SECTION A into a Script in ServerScriptService.
-2. Copy only SECTION B into a LocalScript in StarterPlayer > StarterPlayerScripts.
-3. In SECTION A, configure ADMINS with trusted numeric user IDs (e.g. `[123456] = true`). The individual game owner and Studio test users already have access.
-4. Test using Play in Roblox Studio. RightShift toggles the bottom-right panel. Type a command and press Enter. Prefix `;` is optional.
+[![](https://dcbadge.limes.pink/api/server/https://discord.gg/78ZuWSq)](https://discord.gg/78ZuWSq)
 
-The server creates Staff12AdminCommand. The client waits up to 10 seconds, then reports missing installation instead of waiting forever. Do not run the combined file as one script or via loadstring.
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()
+```
 
-## Commands (28)
-- Movement: speed, jump, sit, stand, freeze, unfreeze, resetstats
-- Effects: fire, sparkles, glow, smoke, shield, unshield, cleareffects
-- Character: heal, fullhealth, respawn
-- Camera: fov, resetfov
-- Emotes: dance, dance2, dance3, wave, cheer, laugh, point, stopanim
-- Help: help
+ - Currently 400 commands
+ - Open Source
+ - 8+ years of development
 
-Commands apply to the administrator's own character. Emotes depend on avatar support. Type a partial command to see suggestions. Not runtime-tested in Studio.
+## Developers
 
-## GitHub
-Upload the four files in this directory to your repository root. MIT license selected for this independent implementation.
+#### Creator: [Edge](https://github.com/EdgeIY)
+#### Developers: [Moon](https://github.com/LorekeeperZinnia), [Zwolf](https://github.com/luatsuki), [Sleaze](https://github.com/sleaze5), [Toon](https://github.com/Toon-arch), [Peyton](https://github.com/peyton2465), [ATP](https://github.com/ionizedparticle)
+
+## Usage
+You can learn how to use all the features of this script in [the wiki](https://github.com/EdgeIY/infiniteyield/wiki)!
+
+## Contributing
+There is no specific rules on contributing (as of now) just open a [pull request](https://github.com/EdgeIY/infiniteyield/pulls) and if it checks out we will merge it!
